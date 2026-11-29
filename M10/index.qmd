@@ -9,10 +9,10 @@ about:
   links:
     - icon: linkedin
       text: LinkedIn
-      href: https://www.linkedin.com/in/
+      href: https://www.linkedin.com/in/daniellesmeza/
     - icon: github
       text: GitHub
-      href: https://github.com/
+      href: https://github.com/dmcpp26
 ---
 
 ## Who am I, and what am I working toward?

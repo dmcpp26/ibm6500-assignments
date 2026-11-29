@@ -1,13 +1,20 @@
 ---
 title: "M10 Hands-on Practice: Sharing Outputs with the Audience"
 author: "Danielle Meza"
-format: html
+format:
+  html:
+    embed-resources: true
 ---
 
 ## Where can I see my website?
 
-[My published website](https://dmcpp26.github.io/ibm6500-assignments)
+[My published website](https://dmcpp26.github.io/ibm6500-assignments/M10/_site/index.html)
 
 ## Where is the code?
 
 [My GitHub repository](https://github.com/dmcpp26/ibm6500-assignments)
+
+## Appendix: Publication Links
+
+- [GitHub Repository](https://github.com/dmcpp26/ibm6500-assignments)
+- [GitHub Pages Website](https://dmcpp26.github.io/ibm6500-assignments/M10/_site/index.html)
