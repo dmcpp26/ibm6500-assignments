@@ -16,7 +16,7 @@ website:
         text: Listings
     right:
       - icon: github
-        href: https://github.com/YOUR-GITHUB-USERNAME
+        href: https://github.com/dmcpp26/ibm6500-assignments
         aria-label: GitHub
   page-footer: "Dani Meza | MSDM, Cal Poly Pomona | Built with Quarto"
 

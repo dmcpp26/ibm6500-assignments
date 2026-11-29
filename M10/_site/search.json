@@ -327,5 +327,40 @@
     "title": "Portfolio Website Project Proposal",
     "section": "",
     "text": "I will build a Quarto portfolio website for job applications in e-commerce and digital marketing analytics, hosted on Netlify and updated through GitHub. The site is aimed at hiring managers for roles such as Marketing Analyst, E-commerce Marketing Specialist, and Digital Marketing Manager. I chose the Marketing Data and Analytics track because it connects my marketing background, my M.S. coursework, and my Culminating Experience Project (CEP).\n\n\n\n\n\n\n\n\nPage\nWhat it shows\nMain audience\n\n\n\n\nHome\nIntroduction and personal statement\nRecruiters and hiring managers\n\n\nDigital Marketing Projects\n2 to 3 projects on content, strategy, and brand\nMarketing managers\n\n\nMarketing Analytics Projects\n3 blog-style projects (list below)\nAnalytics and e-commerce leads\n\n\nResume\nCV built with Markdown and the vitae package\nRecruiters\n\n\n\nThe GA4 traffic report and the Revealjs presentation are projects inside the Marketing Analytics tab, not separate tabs, as the instructions require."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Dani Meza",
+    "section": "",
+    "text": "I’m a digital marketing specialist finishing my M.S. in Digital Marketing Analytics at Cal Poly Pomona. I like turning website, sales, and customer data into decisions a small team can act on.\n\nCareer goal: a Digital Marketing Manager or E-commerce Marketing Specialist role in retail and e-commerce, where I can connect search, site, and sales data to growth."
+  },
+  {
+    "objectID": "index.html#who-am-i-and-what-am-i-working-toward",
+    "href": "index.html#who-am-i-and-what-am-i-working-toward",
+    "title": "Dani Meza",
+    "section": "",
+    "text": "I’m a digital marketing specialist finishing my M.S. in Digital Marketing Analytics at Cal Poly Pomona. I like turning website, sales, and customer data into decisions a small team can act on.\n\nCareer goal: a Digital Marketing Manager or E-commerce Marketing Specialist role in retail and e-commerce, where I can connect search, site, and sales data to growth."
+  },
+  {
+    "objectID": "index.html#what-can-i-do",
+    "href": "index.html#what-can-i-do",
+    "title": "Dani Meza",
+    "section": "What can I do?",
+    "text": "What can I do?\n\n\n\n\n\n\n\nArea\nWhat I work with\n\n\n\n\nDigital marketing\nSocial media, email marketing, content creation\n\n\nWeb and search\nSEO, website management\n\n\nMedia\nPodcast production, video editing\n\n\nAnalytics\nR and Quarto, Google Analytics, Clover and Qualtrics data (CEP)"
+  },
+  {
+    "objectID": "index.html#where-did-i-study",
+    "href": "index.html#where-did-i-study",
+    "title": "Dani Meza",
+    "section": "Where did I study?",
+    "text": "Where did I study?\n\nM.S., Digital Marketing Analytics, Cal Poly Pomona (in progress)\nB.S., Business Administration (Marketing), UC Riverside"
+  },
+  {
+    "objectID": "index.html#what-am-i-working-on-now",
+    "href": "index.html#what-am-i-working-on-now",
+    "title": "Dani Meza",
+    "section": "What am I working on now?",
+    "text": "What am I working on now?\nMy Culminating Experience Project (CEP) is with the CPP Farm Store at Kellogg Ranch. I’m responsible for analyzing the Clover-Online storefront. See the CEP dashboard for a preview of how that analysis will look."
   }
 ]
