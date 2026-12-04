@@ -1,0 +1,42 @@
+---
+title: "GROUP MEMBER EVALUATION FORM"
+author: "Danielle Meza"
+date: today
+format:
+  html:
+    embed-resources: true
+    toc: false
+---
+
+**Name:** Danielle Meza  
+**Date:** December 03  
+**Group Name/Project Name:** Group 5 / CPP FARM STORE
+
+Please evaluate your group members (including you) from 1 to 100% scale. If you believe that a member equally contribute to the group project output submitted, give them 100%. If you believe that a member did not do his or her fair share, assign a percentage less than 100%. Evaluation will be confidential. If a person receives grades that are less than 100% from more than one person, the average of peer evaluation will be weighted to group grade to determine individual grade. Each student must evaluate his/her peers in the absence of the other members to guarantee confidentiality and accuracy. Group grade won't be assigned to you until you submit it. Further if you think there was a group leader who contributed to your group's success greatly above and beyond regular group members, please identify them below and make a comment. If there is a consensus, the MVP may receive up to 10% of the group's score on top of the group score.
+
+*Evaluation period: Week 01 through Proposal Presentation Day. Check MVP for only one person.*
+
+| # | Member Name | Grade (%) | MVP (yes/no) |
+|---|-------------|-----------|--------------|
+| 1 (self) | Danielle Meza | [100] | [no] |
+| 2 | Cecilia Espina | [100] | [no] |
+| 3 | Julie Diaz | [100] | [no] |
+| 4 | Jungmin Woo | [100] | [no] |
+
+
+## Comments on Teammates' Contributions
+
+Briefly make comments on contributions of your teammates to the project. If you gave less than a perfect grade, please justify your evaluation below.
+
+**1. Danielle Meza (self):** I owned the Clover-online storefront work, kept the team's tracker and meeting agendas up to date, and followed through on client and IRB requirements.
+
+**2. Cecilia Espina:** Cecilia took full ownership of the loyalty program survey and stayed organized and communicative on the IRB and client approval steps.
+
+**3. Julie Diaz:** Julieta did a great job leading the SEO and paid search work and consistently brought clear, well-researched ideas to our team discussions.
+
+**4. Jungmin Woo:** Jungmin dug into the category and SKU analytics with careful attention to detail, and she was dependable in delivering her part on time.
+
+
+## MVP Comment (optional)
+
+na
